@@ -1,3 +1,5 @@
+
+
 <p align="center"><img src="assets/logo.jpg" alt="Claw Decode" width="300" /></p>
 
 <h1 align="center">🔓 Claw Decode</h1>
@@ -86,7 +88,7 @@ A hardcoded safety instruction that **cannot be modified without named team revi
 | [🏗 Architecture](architecture/) | 1 | Mermaid diagrams: agent orchestration, tool system, memory lifecycle. |
 | [📘 Patterns Guide](guides/steal-these-patterns.md) | 1 | 5 patterns you can steal for your own AI agent. |
 
-**51 files. Zero source code. Pure analysis.**
+**51 files. Zero leaked source code. Pure analysis.**
 
 ---
 
